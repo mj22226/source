@@ -146,7 +146,6 @@ menu "Target Images"
 		config TARGET_EXT4_JOURNAL
 			bool "Create a journaling filesystem"
 			depends on TARGET_ROOTFS_EXT4FS
-			default y
 			help
 			  Create an ext4 filesystem with a journal.
 
@@ -357,7 +356,7 @@ menu "Target Images"
 		default 236 if TARGET_spacemit
 		default 320 if TARGET_x86_64 || TARGET_x86_generic
 		default 448 if TARGET_bcm27xx || TARGET_mediatek || TARGET_microchipsw || TARGET_rockchip
-		default 104
+		default 1040
 		help
 		  Select the root filesystem partition size.
 
